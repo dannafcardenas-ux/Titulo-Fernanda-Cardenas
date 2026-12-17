@@ -1,0 +1,158 @@
+
+
+body{
+    background-color: white;
+}
+
+div {
+    height: 10px;
+    width: 10px;
+}
+
+.B1 {
+    display: flex;
+}
+
+ 
+.C1 {
+    .R6, .R7, .R8 { background-color: black;}
+}
+
+.C2 {
+     .R5, .R9 { background-color: black;}
+    .R6 {background-color:green;}
+    .R7 {background-color: chartreuse;}
+    .R8 { background-color:greenyellow;}
+}
+
+.C3 {
+    .R5, .R9 { background-color: black;}
+    .R7 {background-color: chartreuse;}
+    .R8 { background-color:greenyellow;}
+    .R6 {background-color: antiquewhite;}
+}
+
+.C4 {
+    .R4, .R8, .R9, .R12, .R13,.R14 { background-color:black ;}
+   .R5 {background-color:green;}
+    .R6 {background-color: chartreuse;}
+    .R7 { background-color:greenyellow;}
+}
+
+.C5 {
+    .R4, .R8, .R11, .R10, .R15 { background-color: black;}
+   .R5, .R6 {background-color: chartreuse;}
+    .R7 { background-color:greenyellow;}
+}
+
+.C6 {
+    .R2,.R8, .R16 { background-color: black;}
+    .R6,.R7  {background-color:greenyellow}
+}
+
+.C7 {
+    .R1, .R4, .R5, .R8, .R16 {background-color: black;}
+    .R7 {background-color: greenyellow;}
+     .R2 {background-color:green;}
+}
+
+.C8 {
+    .R1, .R7, .R16, .R15, .R14 {background-color: black;}
+    .R2 {background-color:green}
+}
+
+.C16 {
+    .R10, .R11, .R12,.R13,.R14 { background-color: black;}
+}
+
+.C15 {
+    .R11,.R15 { background-color: black;}
+    .R12 {background-color: green;}
+    .R13 { background-color:greenyellow}
+}
+
+.C14 {
+    .R10,.R16,.R13,.R14,.R15 { background-color: black;}
+    .R11 {background-color: green;} 
+    .R12 { background-color:chartreuse;}
+}
+
+.C13 {
+    .R5, .R6,.R7, .R10, .R13, .R16 { background-color: black;}
+    .R12 {background-color: chartreuse;}
+    .R11 { background-color:green;}
+    .R14,.R15{background-color: chocolate;}
+}
+
+.C12 {
+    .R4, .R8, .R9, .R13,.R16 { background-color: black;}
+    .R5,.R6,.R7,.R10 {background-color: green;}
+    .R12 {background-color: greenyellow;}
+    .R11 {background-color:chartreuse;}
+    .R14,.R15 {background-color: chocolate;}
+}
+
+.C11 {
+    .R3, .R4, .R13, .R16 { background-color: black;}
+    .R6, .R5, .R7, .R10, .R11  {background-color:chartreuse;}
+    .R8,.R9{background-color:green;}
+    .R15 {background-color: chocolate;}
+    .R14 {background-color: peru;}
+}
+
+.C10 {
+    .R2, .R6, .R13, .R16 {background-color: black;}
+    .R4, .R3{background-color: green;} 
+    .R7, .R10 {background-color:greenyellow;}
+    .R8,.R9{background-color:chartreuse;}
+    .R14, .R15 {background-color:peru;}
+}
+
+.C9 {
+    .R1, .R7, .R13, .R14, .R16 {background-color: black;}
+    .R2, .R3{background-color: green;}
+     .R8, .R9 {background-color:greenyellow;}
+}
+
+  @keyframes movimiento1 {
+        0% {
+            transform: rotate(0deg);
+        }
+
+        100% {
+            transform: rotate(360deg);
+        }
+    }
+.M1 {
+    position: relative;
+    animation: mover 8s infinite ease-in-out;
+}
+
+@keyframes mover {
+
+    0%,
+    100% {
+        transform: translate(0px, 0px);
+    }
+
+    16.6% {
+        transform: translate(150px, 0px);
+    }
+
+    33.3% {
+        transform: translate(300px, 0px);
+    }
+
+    50% {
+        transform: translate(300px, 150px);
+    }
+
+    66.6% {
+        transform: translate(150px, 150px);
+    }
+
+    83.3% {
+        transform: translate(0px, 150px);
+    }
+}
+ 
